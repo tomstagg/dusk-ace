@@ -36,7 +36,7 @@ Put your sight on the gold circle ahead of an enemy to land cannon fire. Keep th
 ## How it was made
 
 - **Model:** built with Claude Opus 5.6 in Claude Code.
-- **Size:** `index.html` is 122,942 bytes (about 123 KB), uncompressed and unminified.
+- **Size:** `index.html` is 125,997 bytes (about 126 KB), uncompressed and unminified.
 - **World:** a 12 km tiling height field, built in web workers and ray-marched in a WebGL2 fragment shader.
 - **HUD:** Canvas 2D.
 - **Audio:** Web Audio, including an original 66-second music loop composed in code at load.
